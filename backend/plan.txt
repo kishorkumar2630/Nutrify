@@ -1,0 +1,28 @@
+1.No of Roles
+    ==> User
+
+2.Routes for users
+    ==>/Register
+    ==>/Login
+    ==>/Track         --  (to track all my food items ate so far)
+    ==>/Track/:date   --  (track by date)
+    ==>/food          --  (show all food items in the DB)
+    ==>/food/:name    --  (search for specific food by name)
+    ==>/addfood       --  (add food items to user DB)
+
+3. Deciding methods for each Routes
+    (a) /Register     --  Post(to store user cred)
+    (b) /Login        --  Post(to validate user)
+    (c) /addfood      --  Post(to add food items)
+    (d) /Track        --  Get(to get all food from DB)
+    (e) /Track/:date  --  Get(show food by date)
+    (f) /food         --  Get(get foods)
+    (g) /food/:name   --  Get(get foods by name)
+
+4. Deciding security
+    (a) For /Register and /Login public routes and remaining are private routes
+
+5. Decide DB collections
+    ==> Users Collection  -- To store user data
+    ==> Foods Collection  -- to store food items and their info
+    ==> FoodTrack Collection  -- to track user food item

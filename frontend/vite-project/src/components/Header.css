@@ -1,0 +1,321 @@
+.site-header-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 45;
+  background-color: rgba(246, 247, 244, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 0.9rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-inline: 1px solid var(--line);
+}
+
+.site-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.site-brand-leaf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+  border-radius: 999px;
+}
+
+.site-brand-wordmark {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.site-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav-links a {
+  text-decoration: none;
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding-block: 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-nav-links a:hover,
+.site-nav-links a[aria-current='page'] {
+  color: var(--ink);
+  border-bottom-color: var(--green);
+}
+
+.site-nav-links a.site-nav-admin-link {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.site-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-login-link {
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.site-login-link:hover {
+  color: var(--green);
+}
+
+.site-cta-btn {
+  text-decoration: none;
+  padding: 0.58rem 1.1rem;
+  border: 1px solid var(--ink);
+  background-color: var(--ink);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-radius: 3px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-cta-btn:hover {
+  background-color: var(--green);
+  border-color: var(--green);
+}
+
+.site-profile-wrap {
+  position: relative;
+}
+
+.site-profile-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--ink);
+  background-color: var(--green);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.site-profile-btn:hover {
+  background-color: var(--ink);
+}
+
+.site-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  width: min(300px, calc(100vw - 2rem));
+  padding: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--ink);
+  box-shadow: 0 14px 32px rgba(20, 24, 21, 0.14);
+  z-index: 50;
+}
+
+.site-profile-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.site-profile-role-badge {
+  padding: 0.15rem 0.45rem;
+  background-color: var(--green-soft);
+  color: var(--green);
+  text-transform: uppercase;
+}
+
+.site-profile-details {
+  margin: 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.site-profile-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+}
+
+.site-profile-row dt {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+.site-profile-row dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: end;
+  word-break: break-all;
+}
+
+.site-profile-id {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.site-profile-admin-link {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--green);
+  background-color: var(--green-soft);
+  color: var(--green);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  text-align: center;
+}
+
+.site-profile-admin-link:hover {
+  background-color: var(--green);
+  color: #ffffff;
+}
+
+.site-profile-admin-link:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.site-logout-btn {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--ink);
+  background-color: var(--ink);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.site-logout-btn:hover {
+  background-color: var(--error);
+  border-color: var(--error);
+}
+
+.site-menu-toggle {
+  display: none;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.site-mobile-drawer {
+  display: none;
+  flex-direction: column;
+  padding: 0.75rem 1.75rem 1.25rem;
+  border-top: 1px solid var(--line);
+  background-color: var(--bg);
+}
+
+.site-mobile-drawer a {
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.site-mobile-logout {
+  padding: 0.65rem 0;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--error);
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+
+.site-brand-logo:focus-visible,
+.site-nav-links a:focus-visible,
+.site-login-link:focus-visible,
+.site-cta-btn:focus-visible,
+.site-profile-btn:focus-visible,
+.site-logout-btn:focus-visible,
+.site-menu-toggle:focus-visible,
+.site-mobile-drawer a:focus-visible,
+.site-mobile-logout:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+@media (max-width: 960px) {
+  .site-header {
+    border-inline: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-nav-links,
+  .site-login-link,
+  .site-cta-btn {
+    display: none;
+  }
+
+  .site-menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-mobile-drawer {
+    display: flex;
+  }
+}
