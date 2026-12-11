@@ -88,7 +88,7 @@ function Login() {
 
     setIsSubmitting(true)
     try {
-      const res = await axios.post('http://localhost:3000/api/users/login', {
+      const res = await axios.post('https://nutrify-2zs1.onrender.com/api/users/login', {
         email: formData.email.trim(),
         password: formData.password,
       })

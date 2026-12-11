@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import axios from 'axios'
 import './AdminDashboard.css'
 
-const API_BASE = 'http://localhost:3000'
+const API_BASE = 'https://nutrify-2zs1.onrender.com'
 
 const INITIAL_FOOD_FORM = {
   name: '',

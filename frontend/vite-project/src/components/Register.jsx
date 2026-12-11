@@ -118,7 +118,7 @@ function Register() {
         weight: Number(formData.weight),
       }
 
-      const res = await axios.post('http://localhost:3000/api/users/register', payload)
+      const res = await axios.post('https://nutrify-2zs1.onrender.com/api/users/register', payload)
       const message = res.data?.message || 'user created successfully'
 
       setStatusMessage({ type: 'success', text: message })

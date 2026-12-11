@@ -6,7 +6,7 @@ import nutrientPlateImg from '../assets/nutrient-plate.jpg'
 import footerGreensImg from '../assets/footer-greens.jpg'
 import './Track.css'
 
-const API_BASE = 'http://localhost:3000'
+const API_BASE = 'https://nutrify-2zs1.onrender.com'
 
 function getTodayIsoDate() {
   const d = new Date()
